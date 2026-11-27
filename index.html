@@ -1,0 +1,1091 @@
+<!DOCTYPE html>
+
+<html lang="ru">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="Семейная история Валентины Егоровны Кочетковой, детство в годы войны и битва за Москву." name="description"/>
+<title>Детство, опалённое войной — Летопись семьи Смирновых</title>
+<style>
+    :root {
+      --bg-paper: #F5F2EB;
+      --bg-card: #FFFFFF;
+      --bg-tint: #EAE5D9;
+      --bg-dark: #161616;
+      --ink-main: #181818;
+      --ink-body: #2C2B29;
+      --ink-muted: #6E6A61;
+      --red-accent: #B32624;
+      --red-hover: #8C1B19;
+      --gold-accent: #8B6B43;
+      --border-soft: #D8D2C5;
+      --border-hard: #181818;
+      --font-display: Georgia, "Times New Roman", serif;
+      --font-serif: Georgia, "Times New Roman", serif;
+      --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; background: var(--bg-paper); color: var(--ink-main); font-family: var(--font-sans); }
+    body { line-height: 1.65; overflow-x: hidden; }
+
+    .progress-bar {
+      position: fixed; top: 0; left: 0; height: 3px; width: 0%;
+      background: var(--red-accent); z-index: 1200; transition: width 0.1s ease-out;
+    }
+
+    .academic-strip {
+      background: var(--bg-dark); color: #D8D3C8; font-size: 0.74rem;
+      letter-spacing: 0.04em; padding: 0.55rem 1.5rem; border-bottom: 1px solid #2D2D2D;
+    }
+    .academic-strip-inner {
+      max-width: 1220px; margin: 0 auto; display: flex; flex-wrap: wrap;
+      justify-content: space-between; align-items: center; gap: 0.5rem 1.5rem;
+    }
+    .academic-strip strong { color: #FFFFFF; font-weight: 600; }
+
+    .navbar {
+      position: sticky; top: 0; z-index: 1000;
+      background: rgba(245, 242, 235, 0.96); backdrop-filter: blur(8px);
+      border-bottom: 2px solid var(--border-hard);
+    }
+    .navbar-inner {
+      max-width: 1220px; margin: 0 auto; padding: 0.85rem 1.5rem;
+      display: flex; justify-content: space-between; align-items: center; gap: 1rem;
+    }
+    .logo { display: flex; align-items: center; gap: 0.75rem; text-decoration: none; color: var(--ink-main); }
+    .logo-tag {
+      background: var(--red-accent); color: #FFF; font-size: 0.7rem; font-weight: 700;
+      letter-spacing: 0.12em; padding: 0.3rem 0.6rem; text-transform: uppercase;
+    }
+    .logo-name { font-family: var(--font-display); font-weight: 700; font-size: 1.05rem; text-transform: uppercase; letter-spacing: 0.03em; }
+
+    .nav-menu { display: flex; flex-wrap: wrap; gap: 1.25rem; list-style: none; }
+    .nav-menu a {
+      text-decoration: none; color: var(--ink-main); font-size: 0.78rem; font-weight: 700;
+      text-transform: uppercase; letter-spacing: 0.07em; transition: color 0.2s;
+    }
+    .nav-menu a:hover { color: var(--red-accent); }
+
+    .container { max-width: 1220px; margin: 0 auto; padding: 0 1.5rem; }
+
+    .hero { padding: 3.5rem 0 4.5rem; border-bottom: 2px solid var(--border-hard); }
+    .hero-kicker {
+      display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem 1.1rem;
+      font-size: 0.76rem; font-weight: 700; text-transform: uppercase;
+      letter-spacing: 0.11em; color: var(--red-accent); margin-bottom: 1.2rem;
+    }
+    .hero-kicker .dot { color: var(--ink-muted); }
+
+    .hero-layout { display: grid; grid-template-columns: 1.22fr 0.78fr; gap: 3.25rem; align-items: start; }
+    .hero-title {
+      font-family: var(--font-display); font-size: clamp(2.6rem, 5.2vw, 4.4rem);
+      line-height: 1.06; font-weight: 700; letter-spacing: -0.02em; margin-bottom: 1.4rem;
+    }
+    .hero-title em { font-style: italic; color: var(--red-accent); }
+    .hero-subtitle {
+      font-family: var(--font-serif); font-size: 1.2rem; line-height: 1.65;
+      color: var(--ink-body); margin-bottom: 1.8rem; max-width: 650px;
+    }
+
+    .passport-box {
+      background: var(--bg-tint); border-left: 3px solid var(--ink-main);
+      padding: 1rem 1.25rem; margin-bottom: 2rem; font-size: 0.88rem;
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 0.75rem 1.5rem;
+    }
+    .passport-item span {
+      display: block; font-size: 0.68rem; font-weight: 700;
+      text-transform: uppercase; letter-spacing: 0.08em; color: var(--ink-muted);
+    }
+    .passport-item strong { color: var(--ink-main); font-weight: 600; }
+
+    .hero-buttons { display: flex; flex-wrap: wrap; gap: 1rem; margin-bottom: 2.25rem; }
+    .btn-dark {
+      background: var(--ink-main); color: #FFF; text-decoration: none;
+      padding: 0.95rem 1.7rem; font-size: 0.82rem; font-weight: 700;
+      letter-spacing: 0.08em; text-transform: uppercase; border: 1px solid var(--ink-main); transition: 0.2s;
+    }
+    .btn-dark:hover { background: var(--red-accent); border-color: var(--red-accent); }
+    .btn-light {
+      background: transparent; color: var(--ink-main); text-decoration: none;
+      padding: 0.95rem 1.7rem; font-size: 0.82rem; font-weight: 700;
+      letter-spacing: 0.08em; text-transform: uppercase; border: 1px solid var(--ink-main); transition: 0.2s;
+    }
+    .btn-light:hover { background: var(--bg-tint); }
+
+    .dossier {
+      background: var(--bg-card); border: 1px solid var(--border-hard);
+      padding: 1.35rem; box-shadow: 7px 7px 0 var(--bg-tint);
+    }
+    .dossier-top {
+      display: flex; justify-content: space-between; align-items: center;
+      border-bottom: 1px solid var(--border-soft); padding-bottom: 0.6rem; margin-bottom: 1rem;
+      font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: var(--ink-muted);
+    }
+    .dossier-img-wrap {
+      position: relative; margin-bottom: 1rem; border: 1px solid var(--border-soft);
+      overflow: hidden; background: #E5E0D5;
+    }
+    .dossier-img-wrap img { width: 100%; aspect-ratio: 4 / 4.5; object-fit: cover; display: block; }
+    .dossier-caption {
+      font-size: 0.76rem; color: var(--ink-muted); padding: 0.45rem 0.65rem;
+      background: var(--bg-paper); border-top: 1px solid var(--border-soft);
+    }
+    .dossier-list { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+    .dossier-list td { padding: 0.5rem 0; border-bottom: 1px dashed var(--border-soft); vertical-align: top; }
+    .dossier-list td:first-child {
+      width: 40%; font-size: 0.7rem; font-weight: 700; text-transform: uppercase;
+      letter-spacing: 0.06em; color: var(--ink-muted); padding-right: 0.5rem;
+    }
+    .dossier-list tr:last-child td { border-bottom: none; }
+
+    .facts-strip { background: var(--bg-card); border-bottom: 2px solid var(--border-hard); }
+    .facts-grid { display: grid; grid-template-columns: repeat(4, 1fr); }
+    .fact-cell { padding: 1.75rem 1.5rem; border-right: 1px solid var(--border-soft); }
+    .fact-cell:last-child { border-right: none; }
+    .fact-num { font-family: var(--font-display); font-size: 2.35rem; font-weight: 700; color: var(--red-accent); line-height: 1.1; margin-bottom: 0.35rem; }
+    .fact-label { font-size: 0.84rem; color: var(--ink-body); line-height: 1.4; }
+
+    .chapter { padding: 4.75rem 0; border-bottom: 1px solid var(--border-soft); }
+    .chapter-header { margin-bottom: 2.5rem; }
+    .chapter-tag {
+      display: inline-flex; align-items: center; gap: 0.65rem; font-size: 0.75rem;
+      font-weight: 700; text-transform: uppercase; letter-spacing: 0.13em; color: var(--red-accent); margin-bottom: 0.75rem;
+    }
+    .chapter-tag::before { content: ""; width: 28px; height: 2px; background: var(--red-accent); }
+    .chapter-title { font-family: var(--font-display); font-size: clamp(2rem, 3.6vw, 3rem); line-height: 1.14; font-weight: 700; max-width: 820px; }
+    .chapter-title em { font-style: italic; color: var(--gold-accent); }
+
+    .two-col { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 3.25rem; align-items: start; }
+    .two-col.reverse { grid-template-columns: 0.85fr 1.15fr; }
+
+    .prose p { font-family: var(--font-serif); font-size: 1.13rem; line-height: 1.8; color: var(--ink-body); margin-bottom: 1.35rem; }
+    .prose p.dropcap::first-letter {
+      float: left; font-family: var(--font-display); font-size: 4rem; line-height: 0.8;
+      padding-right: 0.7rem; padding-top: 0.25rem; font-weight: 700; color: var(--red-accent);
+    }
+
+    .voice-card {
+      margin: 2rem 0; background: var(--bg-card); border: 1px solid var(--border-hard);
+      border-left: 5px solid var(--red-accent); padding: 1.6rem 1.8rem; box-shadow: 5px 5px 0 var(--bg-tint);
+    }
+    .voice-head {
+      display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem;
+      font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.11em; color: var(--red-accent);
+    }
+    .voice-card blockquote { font-family: var(--font-display); font-style: italic; font-size: 1.28rem; line-height: 1.48; color: var(--ink-main); margin-bottom: 0.75rem; }
+    .voice-author { font-size: 0.82rem; font-weight: 600; color: var(--ink-muted); }
+    .voice-card audio { width: 100%; margin-top: 1rem; height: 36px; }
+
+    .photo-frame { background: var(--bg-card); border: 1px solid var(--border-soft); padding: 0.9rem; box-shadow: 0 4px 16px rgba(0,0,0,0.04); }
+    .photo-frame img { width: 100%; display: block; cursor: zoom-in; transition: opacity 0.2s; }
+    .photo-frame img:hover { opacity: 0.94; }
+    .photo-frame figcaption {
+      margin-top: 0.8rem; display: flex; justify-content: space-between; align-items: flex-start;
+      gap: 0.75rem; font-size: 0.82rem; color: var(--ink-muted); line-height: 1.45;
+    }
+    .badge-fund {
+      font-size: 0.68rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em;
+      color: var(--gold-accent); border: 1px solid var(--gold-accent); padding: 0.15rem 0.45rem; white-space: nowrap;
+    }
+
+    .encyclopedia-note { background: var(--bg-tint); border: 1px solid var(--border-hard); padding: 1.65rem 1.85rem; margin: 2rem 0; }
+    .encyclopedia-badge {
+      display: inline-block; background: var(--ink-main); color: #FFF; font-size: 0.68rem;
+      font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; padding: 0.2rem 0.55rem; margin-bottom: 0.65rem;
+    }
+    .encyclopedia-note h4 { font-family: var(--font-display); font-size: 1.25rem; margin-bottom: 0.5rem; }
+    .encyclopedia-note p { font-family: var(--font-sans); font-size: 0.95rem; line-height: 1.6; color: var(--ink-body); margin-bottom: 0; }
+
+    .docs-tabs { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1.5rem; }
+    .doc-tab-btn {
+      background: var(--bg-card); border: 1px solid var(--border-hard); padding: 0.65rem 1.15rem;
+      font-family: var(--font-sans); font-size: 0.8rem; font-weight: 700; text-transform: uppercase;
+      letter-spacing: 0.06em; cursor: pointer; transition: 0.2s;
+    }
+    .doc-tab-btn.active, .doc-tab-btn:hover { background: var(--ink-main); color: #FFF; }
+    .doc-viewer {
+      background: var(--bg-card); border: 1px solid var(--border-hard); padding: 1.5rem;
+      display: grid; grid-template-columns: 1fr 0.9fr; gap: 2rem; align-items: center;
+    }
+    .doc-viewer img { width: 100%; max-height: 440px; object-fit: contain; background: #F9F8F5; border: 1px solid var(--border-soft); cursor: zoom-in; }
+    .doc-meta h3 { font-family: var(--font-display); font-size: 1.45rem; margin-bottom: 0.75rem; }
+    .doc-meta p { font-size: 0.96rem; color: var(--ink-body); margin-bottom: 1rem; line-height: 1.6; }
+    .doc-highlight { background: #FDF3F2; border-left: 3px solid var(--red-accent); padding: 0.85rem 1rem; font-size: 0.9rem; font-weight: 500; }
+
+    .filter-bar { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1.75rem 0 2rem; }
+    .filter-btn {
+      background: transparent; border: 1px solid var(--border-soft); padding: 0.5rem 1rem;
+      font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em;
+      cursor: pointer; color: var(--ink-body); transition: 0.2s;
+    }
+    .filter-btn.active, .filter-btn:hover { border-color: var(--red-accent); background: var(--red-accent); color: #FFF; }
+    .cards-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(275px, 1fr)); gap: 1.35rem; }
+    .event-card {
+      background: var(--bg-card); border: 1px solid var(--border-hard); padding: 1.5rem;
+      display: flex; flex-direction: column; justify-content: space-between; transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .event-card:hover { transform: translateY(-4px); box-shadow: 6px 6px 0 var(--red-accent); }
+    .event-card-head {
+      display: flex; justify-content: space-between; align-items: center;
+      padding-bottom: 0.65rem; margin-bottom: 0.9rem; border-bottom: 1px solid var(--border-soft);
+    }
+    .event-year { font-family: var(--font-display); font-weight: 700; font-size: 1.2rem; color: var(--red-accent); }
+    .event-code { font-size: 0.7rem; font-weight: 700; color: var(--ink-muted); letter-spacing: 0.08em; }
+    .event-card h3 { font-family: var(--font-display); font-size: 1.25rem; line-height: 1.25; margin-bottom: 0.65rem; }
+    .event-card p { font-size: 0.92rem; color: var(--ink-body); line-height: 1.55; }
+
+    .sources-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(265px, 1fr)); gap: 1.35rem; margin-top: 2rem; }
+    .source-box { background: var(--bg-card); border: 1px solid var(--border-soft); border-top: 4px solid var(--ink-main); padding: 1.5rem; }
+    .source-index { font-family: var(--font-display); font-size: 1.75rem; font-weight: 700; color: var(--red-accent); margin-bottom: 0.35rem; }
+    .source-kind { font-size: 0.7rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: var(--ink-muted); margin-bottom: 0.5rem; }
+    .source-box p { font-size: 0.94rem; line-height: 1.55; margin-bottom: 0.75rem; }
+    .source-link { display: inline-block; font-size: 0.8rem; font-weight: 700; color: var(--red-accent); text-decoration: none; border-bottom: 1px solid var(--red-accent); }
+
+    .epilogue { background: var(--bg-tint); color: var(--ink-main); padding: 5rem 1.5rem; margin-top: 3rem; border-top: 1px solid var(--border-soft); }
+    .epilogue-inner { max-width: 960px; margin: 0 auto; display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 3rem; align-items: center; }
+    .epilogue h2 { font-family: var(--font-display); font-size: clamp(2rem, 3.8vw, 3rem); line-height: 1.15; margin-bottom: 1.25rem; }
+    .epilogue h2 em { color: var(--red-accent); font-style: italic; }
+    .epilogue p { font-family: var(--font-serif); font-size: 1.14rem; line-height: 1.75; color: var(--ink-body); margin-bottom: 1.25rem; }
+    .epilogue-photo { border: 1px solid var(--border-soft); background: #FFF; padding: 0.75rem; box-shadow: 7px 7px 0 rgba(139,107,67,0.16); }
+    .epilogue-photo img { width: 100%; display: block; cursor: zoom-in; border-radius: 2px; }
+
+    footer { background: #0E0E0E; color: #8E8A80; padding: 2rem 1.5rem; font-size: 0.82rem; border-top: 1px solid #242424; }
+    .footer-inner { max-width: 1220px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem; }
+    .footer-inner a { color: #F5F2EB; text-decoration: none; font-weight: 700; text-transform: uppercase; font-size: 0.76rem; letter-spacing: 0.08em; }
+
+    .modal {
+      position: fixed; inset: 0; background: rgba(12, 12, 12, 0.94); display: none;
+      align-items: center; justify-content: center; z-index: 2000; padding: 2rem;
+    }
+    .modal.open { display: flex; }
+    .modal-box { max-width: 960px; max-height: 92vh; text-align: center; }
+    .modal-box img { max-width: 100%; max-height: 78vh; border: 2px solid #FFF; background: #FFF; }
+    .modal-text { color: #F5F2EB; margin-top: 0.9rem; font-family: var(--font-serif); font-size: 1.05rem; }
+    .modal-close { position: absolute; top: 1.25rem; right: 1.75rem; background: none; border: none; color: #FFF; font-size: 2.4rem; cursor: pointer; }
+
+    @media (max-width: 960px) {
+      .hero-layout, .two-col, .two-col.reverse, .doc-viewer, .epilogue-inner { grid-template-columns: 1fr; }
+      .facts-grid { grid-template-columns: repeat(2, 1fr); }
+      .fact-cell:nth-child(2) { border-right: none; }
+      .fact-cell:nth-child(1), .fact-cell:nth-child(2) { border-bottom: 1px solid var(--border-soft); }
+      .nav-menu { display: none; }
+    }
+
+    .battle-timeline { position: relative; display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+    .battle-event { text-align: left; background: var(--bg-card); border: 1px solid var(--border-soft); border-top: 3px solid var(--gold-accent); padding: 1.1rem; cursor: pointer; font: inherit; color: inherit; transition: .2s; }
+    .battle-event:hover, .battle-event.active { border-color: var(--red-accent); box-shadow: 4px 4px 0 var(--bg-tint); transform: translateY(-2px); }
+    .battle-event strong { display: block; color: var(--red-accent); font-family: var(--font-display); font-size: 1.05rem; margin-bottom: .35rem; }
+    .battle-event span { display: block; font-weight: 700; margin-bottom: .35rem; }
+    .battle-detail { display: grid; grid-template-columns: 1fr .85fr; gap: 1.5rem; align-items: start; margin-top: 1.25rem; padding: 1.5rem; background: var(--bg-card); border: 1px solid var(--border-hard); }
+    .battle-detail h3 { font-family: var(--font-display); font-size: 1.55rem; margin-bottom: .6rem; }
+    .battle-detail p { color: var(--ink-body); line-height: 1.7; }
+    .battle-detail img { width: 100%; max-height: 300px; object-fit: cover; border: 1px solid var(--border-soft); }
+    .story-note { background: var(--bg-card); border: 1px solid var(--border-soft); padding: 1.4rem; }
+    .story-note h3 { font-family: var(--font-display); font-size: 1.3rem; margin-bottom: .6rem; }
+    .story-note p { color: var(--ink-body); line-height: 1.65; margin-bottom: .8rem; }
+    .story-note a { color: var(--red-accent); font-weight: 700; }
+    .music-player { position: fixed; right: .8rem; bottom: .8rem; z-index: 1500; display: flex; align-items: center; gap: .45rem; padding: .38rem .55rem; background: rgba(255,255,255,.94); border: 1px solid var(--border-hard); box-shadow: 0 2px 10px rgba(0,0,0,.10); border-radius: 999px; max-width: calc(100vw - 1.6rem); }
+    .music-player button { border: 0; background: var(--ink-main); color: white; padding: .42rem .65rem; cursor: pointer; font-weight: 700; font-size: .78rem; border-radius: 999px; white-space: nowrap; }
+    .music-player small { color: var(--ink-muted); }
+    .family-connection { max-width: 900px; margin-top: 1rem; padding-left: 1rem; border-left: 3px solid var(--red-accent); color: var(--ink-body); font-family: var(--font-serif); font-size: 1.05rem; line-height: 1.65; }
+    .story-disclosure { margin-top: 1.5rem; border-top: 1px solid var(--border-soft); border-bottom: 1px solid var(--border-soft); }
+    .story-disclosure summary { cursor: pointer; list-style: none; padding: 1.1rem .2rem; font-weight: 700; font-size: 1.05rem; display: flex; justify-content: space-between; align-items: center; }
+    .story-disclosure summary::-webkit-details-marker { display: none; }
+    .story-disclosure summary::after { content: '+'; color: var(--red-accent); font-size: 1.5rem; font-weight: 400; }
+    .story-disclosure[open] summary::after { content: '−'; }
+    .disclosure-content { padding: .25rem 0 1.5rem; }
+    .disclosure-hint { color: var(--ink-muted); margin: 0 0 1rem; font-size: .9rem; }
+    .volume-control { display: flex; align-items: center; gap: .3rem; font-size: .7rem; color: var(--ink-body); white-space: nowrap; }
+    .volume-control input { width: 65px; accent-color: var(--red-accent); cursor: pointer; }
+    .volume-control span { min-width: 2.5em; font-variant-numeric: tabular-nums; }
+    @media (max-width: 760px) { .battle-timeline { grid-template-columns: 1fr 1fr; } .battle-detail { grid-template-columns: 1fr; } .music-player { right: .5rem; bottom: .5rem; flex-wrap: wrap; max-width: calc(100vw - 1rem); } .volume-control input { width: 75px; } }
+    @media (max-width: 480px) { .battle-timeline { grid-template-columns: 1fr; } }
+
+
+    .chapter-divider { width: 54px; height: 2px; background: var(--red-accent); margin: 0 0 1rem; }
+    .photo-year { font-size: .78rem; color: var(--gold-accent); font-weight: 700; white-space: nowrap; }
+    /* Карточки юных героев: широкая архивная полоса с фотографией слева */
+    #children-stories { position: relative; background: #eee9df; border-top: 1px solid #c9c0b2; border-bottom: 1px solid #c9c0b2; }
+    #children-stories .chapter-header { padding-top: .7rem; }
+    #children-stories .chapter-title { max-width: 900px; }
+    .stories-slider-wrap { display: grid; grid-template-columns: 44px minmax(0,1fr) 44px; align-items: center; gap: 1rem; margin-top: 1.8rem; }
+    .stories-slider { display: flex; gap: 1.25rem; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; padding: .6rem .2rem 1.4rem; scrollbar-width: thin; scrollbar-color: #9d8870 #ddd5c8; }
+    .story-slide { flex: 0 0 100%; min-width: 0; min-height: 390px; display: grid; grid-template-columns: minmax(280px, 42%) minmax(0,1fr); scroll-snap-align: start; background: #fbfaf6; border: 1px solid #bdb3a4; box-shadow: 8px 8px 0 rgba(120,101,77,.13); position: relative; }
+    .story-slide::after { content: ""; position: absolute; left: 42%; top: 1.4rem; bottom: 1.4rem; border-left: 1px dashed #c7b9a7; pointer-events: none; }
+    .story-slide > img { width: 100%; height: 100%; min-height: 390px; max-height: 470px; object-fit: cover; display: block; cursor: zoom-in; padding: .65rem; background: #e4ded2; }
+    .story-slide-body { padding: clamp(1.5rem,3.5vw,3.2rem); display: flex; flex-direction: column; justify-content: center; align-items: flex-start; }
+    .story-slide .chapter-tag { color: #9b332d; font-size: .72rem; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; border-bottom: 1px solid #d8cfc1; padding-bottom: .8rem; width: 100%; }
+    .story-slide h3 { font-family: var(--font-display); font-size: clamp(1.8rem,3vw,2.65rem); line-height: 1.15; margin: 1.1rem 0 1rem; }
+    .story-slide p { color: #38342f; font-family: var(--font-serif); font-size: clamp(1rem,1.35vw,1.16rem); line-height: 1.85; margin-bottom: 1.25rem; max-width: 690px; }
+    .story-slide a { color: var(--red-accent); font-weight: 700; }
+    .story-source-label { color: #8a7a68; font-size: .88rem; letter-spacing: .08em; border-top: 1px solid #d8cfc1; padding-top: .8rem; width: 100%; }
+    .slider-arrow { width: 44px; height: 44px; border: 1px solid #8d7d6a; background: #f8f5ef; color: #3a332b; cursor: pointer; font-size: 1.4rem; transition: .2s; }
+    .slider-arrow:hover { background: #8f302b; border-color: #8f302b; color: white; }
+    .slider-hint { color: var(--ink-muted); font-size: .82rem; text-align: center; margin-top: .25rem; }
+    @media (max-width: 700px) {
+      .stories-slider-wrap { grid-template-columns: 30px minmax(0,1fr) 30px; gap: .35rem; }
+      .story-slide { grid-template-columns: 1fr; }
+      .story-slide::after { display: none; }
+      .story-slide > img { min-height: 230px; max-height: 290px; height: 260px; }
+      .story-slide-body { padding: 1.3rem; }
+      .slider-arrow { width: 30px; height: 38px; }
+    }
+    .footer-main { padding-bottom: 1.5rem; border-bottom: 1px solid #393630; }
+    .footer-sources { max-width: 1220px; margin: 1.5rem auto 0; }
+    .footer-sources h3 { color: #F5F2EB; font-family: var(--font-display); font-size: 1.15rem; margin-bottom: .8rem; }
+    .footer-sources ul { columns: 2; column-gap: 2.5rem; padding-left: 1.1rem; }
+    .footer-sources li { break-inside: avoid; margin: 0 0 .45rem; }
+    .footer-sources a { color: #D7C7B2; text-decoration: underline; }
+    .footer-credit { color: #9D988D; font-size: .78rem; margin-top: 1rem; }
+    @media (max-width: 700px) { .stories-slider-wrap { gap: .35rem; } .slider-arrow { width: 34px; height: 34px; } .footer-sources ul { columns: 1; } .voice-head { flex-direction: column; align-items: flex-start; gap: .25rem; } }
+\n
+    /* Более собранная верстка: меньше пустых промежутков, без декоративных теней */
+    .chapter { padding: 3.1rem 0; }
+    .chapter-header { margin-bottom: 1.35rem; }
+    .two-col, .two-col.reverse { gap: 2rem; }
+    .prose p { line-height: 1.68; margin-bottom: .95rem; }
+    .photo-frame, .dossier, .voice-card, .epilogue-photo, .story-slide,
+    .event-card, .battle-event, .battle-detail, .music-player {
+      box-shadow: none !important;
+    }
+    .photo-frame { padding: .65rem; }
+    .voice-card { margin: 1.25rem 0; padding: 1.25rem 1.4rem; }
+    .encyclopedia-note { margin: 1.25rem 0; padding: 1.25rem 1.4rem; }
+    .epilogue { padding: 3.5rem 1.5rem; margin-top: 1.5rem; }
+    .epilogue-inner { gap: 2rem; }
+    .childhood-intro-layout { display: grid; grid-template-columns: 1.08fr .92fr; gap: 2.4rem; align-items: start; }
+    .childhood-copy .chapter-header { margin-bottom: 1.15rem; }
+    .childhood-photo { margin-top: .15rem; }
+    .childhood-photo img { max-height: 540px; object-fit: contain; background: #eeeae2; }
+    .story-slide { min-height: 350px; }
+    .story-slide > img { min-height: 350px; }
+    .stories-slider { padding-bottom: .6rem; }
+    @media (max-width: 960px) {
+      .childhood-intro-layout { grid-template-columns: 1fr; }
+      .childhood-photo { max-width: 680px; }
+    }
+    @media (max-width: 700px) {
+      .chapter { padding: 2.35rem 0; }
+      .chapter-header { margin-bottom: 1rem; }
+      .prose p { font-size: 1.04rem; }
+    }
+  
+.operation-context { max-width:900px; margin:0 auto 2rem; padding:0 0 0 .9rem; border-left:2px solid var(--red-accent); font-size:.94rem; line-height:1.65; }
+.operation-context strong { color:var(--red-accent); }
+.footer-sources li { margin:.45rem 0; line-height:1.5; }
+.footer-sources li:not(:has(a)) { color:var(--link-color, inherit); }
+
+.context-disclosure { max-width: 900px; margin: 0 auto 2rem; text-align:center; } .context-disclosure .disclosure-content { max-width: 760px; margin:0 auto; text-align:center; } .context-disclosure .disclosure-content p { line-height:1.75; margin:0 auto; text-align:left; }
+</style>
+</head>
+<body>
+<div class="progress-bar" id="progressBar"></div>
+<nav class="navbar">
+<div class="navbar-inner">
+<a class="logo" href="#">
+<span class="logo-tag">Семейный архив</span>
+<span class="logo-name">Семейная хроника</span>
+</a>
+<ul class="nav-menu">
+<li><a href="#childhood">Семья и начало</a></li>
+<li><a href="#father">Отец-фронтовик</a></li>
+<li><a href="#occupation">10 дней оккупации</a></li>
+<li><a href="#soldier">Память детства</a></li>
+<li><a href="#labor">Тыл и 1947 год</a></li>
+<li><a href="#battle">Битва за Москву</a></li>
+<li><a href="#children-stories">Дети войны</a></li>
+<li><a href="#kartoteka">Картотека</a></li>
+<li><a href="#sources">Источники</a></li>
+</ul>
+</div>
+</nav>
+<header class="hero">
+<div class="container">
+<div class="hero-layout">
+<div>
+<h1 class="hero-title">Детство, <em>опалённое</em> войной</h1>
+<p class="hero-subtitle">
+            О Великой Отечественной войне написаны тысячи книг. Но есть свидетельства, которые не попадают в учебники — живые голоса детей. Моей прабабушке Валентине Егоровне было пять лет, когда началась война. Сегодня она жива и делится воспоминаниями о своём детстве.
+          </p>
+<div class="voice-card">
+<div class="voice-head">
+<span>Запись из личных архивов</span>
+<span>1941 год</span>
+</div>
+<blockquote>«Мне был пятый год. Началась война. Жили мы в деревне, работали в колхозе. Дети — мы в школе учились…»</blockquote>
+<div class="voice-author">— Валентина Егоровна Кочеткова (род. 1936)</div>
+<audio controls="" src="assets/audio1.m4a"></audio>
+</div>
+</div>
+<aside class="dossier">
+<div class="dossier-img-wrap">
+<img alt="Валентина Егоровна, около 20 лет" onclick="openModal(this.src, 'Валентина Егоровна Кочеткова в молодости, около 20 лет. Фотография из семейного альбома.')" src="assets/valentina-young.jpg"/>
+<div class="dossier-caption">Валентина Егоровна, около 20 лет. Снимок из семейного альбома.</div>
+</div>
+<table class="dossier-list">
+<tr>
+<td>Герой архива</td>
+<td><strong>Кочеткова Валентина Егоровна</strong></td>
+</tr>
+<tr>
+<td>Год рождения</td>
+<td>1936 г.</td>
+</tr>
+<tr>
+<td>Малая родина</td>
+<td>д. Федино, Солнечногорский р-н, Московская обл.</td>
+</tr>
+</table>
+</aside>
+</div>
+</div>
+</header>
+<section class="facts-strip">
+<div class="container">
+<div class="facts-grid">
+<div class="fact-cell">
+<div class="fact-num">5 лет</div>
+<div class="fact-label">было Вале летом 1941 года, когда началась Великая Отечественная война</div>
+</div>
+<div class="fact-cell">
+<div class="fact-num">9 дней</div>
+<div class="fact-label">прошло с момента призыва отца (27.08.1941) до его гибели под Смоленском</div>
+</div>
+<div class="fact-cell">
+<div class="fact-num">10 суток</div>
+<div class="fact-label">вся деревня Федино провела в закрытом картофельном хранилище в оккупации</div>
+</div>
+<div class="fact-cell">
+<div class="fact-num">8 из 8</div>
+<div class="fact-label">мужчин ушли на фронт из восьми домов деревни Федино — не вернулся ни один</div>
+</div>
+</div>
+</div>
+</section>
+<section class="chapter" id="childhood">
+<div class="container">
+<div class="childhood-intro-layout">
+<div class="childhood-copy">
+<div class="chapter-header">
+<div aria-hidden="true" class="chapter-divider"></div>
+<h2 class="chapter-title">Жизнь в деревне Федино</h2>
+</div>
+<div class="prose">
+<p class="dropcap">
+            Моя прабабушка Валентина Егоровна родилась в 1936 году в подмосковной деревне Федино Солнечногорского района. Когда летом 1941 года грянула война, ей шёл пятый год — возраст, в котором мир ещё кажется большим, светлым и защищённым.
+          </p>
+<p>
+            В крестьянской семье росли четверо детей; самый младший брат, Борис, появился на свет уже после начала войны. Отец, Егор Иванович Смирнов, работал заведующим фермой, а мама трудилась дояркой в колхозе. Жили бедно, по-деревенски скромно, но очень дружно.
+          </p>
+<p>
+            Привычная мирная жизнь оборвалась в два этапа: сначала в августе 1941 года на фронт забрали отца, а в конце ноября того же года немецкие войска вошли непосредственно в Федино.
+          </p>
+</div>
+</div>
+<figure class="photo-frame childhood-photo">
+<img alt="Валентина Егоровна около 10 лет, послевоенное фото" data-fallback-index="0" id="valentinaChildhoodPhoto" onclick="openModal(this.src, 'Валентина Егоровна (справа), около 10 лет. Фотография сделана после войны.')" src="assets/two-girls.jpg"/>
+<figcaption>
+<span>Валентина Егоровна (справа), около 10 лет. Снимок сделан в первые послевоенные годы.</span>
+<span class="photo-year">1950-е годы</span>
+</figcaption>
+</figure>
+</div>
+</div>
+</section>
+<section class="chapter" id="father">
+<div class="container">
+<div class="chapter-header">
+<div aria-hidden="true" class="chapter-divider"></div>
+<h2 class="chapter-title">Егор Иванович Смирнов</h2>
+</div>
+<div class="two-col">
+<div class="prose">
+<p class="dropcap">
+            Отца моей прабабушки призвали на фронт 27 августа 1941 года — в самые тяжёлые первые месяцы войны. Повестку вручили сразу после того, как он привёз жену с новорождённым сыном Борисом из больницы домой.
+          </p>
+<p>
+            Воевать красноармейцу Егору Ивановичу довелось всего девять дней. Он погиб 5 сентября 1941 года в боях под Смоленском (в районе города Ельни), став участником одного из самых кровопролитных сражений начала войны, где советские части ценой огромных потерь задерживали наступление вермахта на Москву.
+          </p>
+<p>
+            Немецкий снаряд попал прямо в окоп, где находились бойцы. Егор Иванович скончался от тяжёлых ран в тот же день. Позже в Федино приехал его сослуживец, чудом выживший при том обстреле, и лично рассказал семье обстоятельства его гибели.
+          </p>
+<div class="voice-card">
+<div class="voice-head">
+<span>Запись из личных архивов</span>
+<span>Август — сентябрь 1941</span>
+</div>
+<blockquote>«…У нас родился мой брат Борис маленький. Привёз он (папа) маму из больницы, а самого взяли на фронт. Ушёл на фронт. И погиб он тут же в этом же году. В Смоленске. У меня адрес его есть. Он похоронен у нас в Смоленске…»</blockquote>
+<div class="voice-author">— Валентина Егоровна Кочеткова</div>
+<audio controls="" src="assets/audio2.m4a"></audio>
+</div>
+</div>
+<div>
+<div class="docs-tabs">
+<button class="doc-tab-btn active" onclick="switchDoc(0, this)">Книга памяти (стр. 271)</button>
+<button class="doc-tab-btn" onclick="switchDoc(1, this)">Список потерь — начало записи</button>
+<button class="doc-tab-btn" onclick="switchDoc(2, this)">Перезахоронение в Ельне</button>
+</div>
+<div class="doc-viewer" id="docViewer">
+<img alt="Книга памяти Московской области" id="docImg" onclick="openModal(this.src, document.getElementById('docTitle').textContent)" src="assets/doc-kniga.jpg"/>
+<div class="doc-meta">
+<span class="encyclopedia-badge">Архивный документ</span>
+<h3 id="docTitle">Книга памяти. Московская область. Книга 1</h3>
+<p id="docDesc">Официальное печатное издание, фиксирующее данные о жителях Подмосковья, погибших и пропавших без вести в годы Великой Отечественной войны.</p>
+<div class="doc-highlight" id="docQuote">
+                «СМИРНОВ Егор Иванович, кр-ц, 1908 г.р., д. Захарьино. Призван 27.08.41 г. Умер от ран 05.09.41 г. Похоронен: г. Ельня Смоленской обл.»
+              </div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="chapter" id="occupation">
+<details class="story-disclosure context-disclosure"><summary>Исторический контекст: Федино и Клинско-Солнечногорская операция</summary><div class="disclosure-content"><p>Федино находилось в районе боевых действий на подступах к Солнечногорску. Оборонительный этап Клинско-Солнечногорского направления завершился 5 декабря 1941 года; наступление Красной армии на этом направлении началось 6 декабря. Семейное воспоминание о пребывании жителей в картофельном хранилище передаёт местный опыт этих событий.</p></div></details><div class="container">
+<div class="chapter-header">
+<div aria-hidden="true" class="chapter-divider"></div>
+<h2 class="chapter-title">Десять дней в картофельном хранилище</h2>
+</div>
+<div class="two-col reverse">
+<div style="display: flex; flex-direction: column; gap: 1.5rem;">
+<figure class="photo-frame">
+<img alt="Немецкие солдаты зимой в оккупированной советской деревне" onclick="openModal(this.src, 'Немецкие солдаты зимой в оккупированной советской деревне, ноябрь–декабрь 1941 г.')" src="assets/winter-village.jpg"/>
+<figcaption>
+<span>Немецкие солдаты зимой в оккупированной советской деревне.</span>
+<span class="photo-year">1941 год</span>
+</figcaption>
+</figure>
+<figure class="photo-frame">
+<img alt="Обыск крестьянского дома" onclick="openModal(this.src, 'Оккупационный режим в советской деревне: реквизиция продуктов и тёплых вещей.')" src="assets/occupation-village.jpg"/>
+<figcaption>
+<span>Обыск крестьянского двора оккупантами.</span>
+<span class="photo-year">1941 год</span>
+</figcaption>
+</figure>
+</div>
+<div class="prose">
+<p class="dropcap">
+            В конце ноября 1941 года передовые части вермахта вошли в деревню Федино. Шёл решающий этап битвы за Москву — последнее наступление гитлеровской армии на советскую столицу.
+          </p>
+<p>
+            Немецкие солдаты заняли все тёплые крестьянские избы и здание школы, а мирных жителей выгнали на декабрьский мороз. Вся деревня — старики, женщины и маленькие дети — оказалась в закрытом колхозном картофельном хранилище. Люди спали прямо поверх картошки, согревая друг друга дыханием.
+          </p>
+<p>
+            Оккупанты забирали у жителей всё, что могло пригодиться: еду, скотину, тёплую одежду; один из домов в деревне сожгли. При этом сами немецкие солдаты страшно мёрзли в тонких шинелях и пилотках, отмораживая уши в подмосковную метель. Когда в декабре 1941 года началось контрнаступление Красной армии под Москвой, немцы бежали из Федино так стремительно, что в брошенных ими избах печки оставались ещё тёплыми.
+          </p>
+<div class="voice-card">
+<div class="voice-head">
+<span>Запись из личных архивов</span>
+<span>Ноябрь — декабрь 1941</span>
+</div>
+<blockquote>«Жили с немцами. Жили мы в хранилище. Немцы жили у нас в домах, а выгнали нас в хранилище, где накопана была картошка. Ну, закрыто это было хранилище, лежала там картошка. Мы в этой картошке… Вся деревня там была, жила, все дети, все взрослые. Все жили в этой картошке…»</blockquote>
+<div class="voice-author">— Валентина Егоровна Кочеткова</div>
+<audio controls="" src="assets/audio3.m4a"></audio>
+</div>
+<div class="voice-card" style="border-left-color: var(--gold-accent);">
+<div class="voice-head" style="color: var(--gold-accent);">
+<span>Запись из личных архивов</span>
+<span>Декабрь 1941</span>
+</div>
+<blockquote>«Немцы нас не трогали. Нет, я бы не скажу, что трогали. Но там какая была метель, вьюга какая была. Страшно заметало всё. У кого было, они взяли, а детей много было. А что толку? Детские валенки не влезли никому…»</blockquote>
+<div class="voice-author">— Валентина Егоровна Кочеткова</div>
+<audio controls="" src="assets/audio4.m4a"></audio>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="chapter" id="soldier">
+<div class="container">
+<div class="chapter-header">
+<div aria-hidden="true" class="chapter-divider"></div>
+<h2 class="chapter-title">Солдат <em>с голубыми глазами</em></h2>
+</div>
+<div class="two-col">
+<div class="prose">
+<p class="dropcap">
+            После того как советские войска выбили противника из окрестностей Солнечногорска, заснеженные поля вокруг Федино остались усеяны телами погибших красноармейцев. Взрослых мужчин в деревне не было — все воевали. Хоронить павших бойцов взялись местные девчонки 16–17 лет: они собирали тела по полям и предавали их земле.
+          </p>
+<p>
+            Маленькие дети, ещё не осознававшие до конца, что такое смерть, из детского любопытства бегали смотреть на солдат. Один из них запомнился пятилетней Вале на всю оставшуюся жизнь.
+          </p>
+<p>
+            Он сидел внутри того самого картофельного хранилища, где всего несколько дней назад пряталась от врага вся деревня. Боец облокотился на руку, склонил голову и смотрел в пустоту широко открытыми, ярко-голубыми мёртвыми глазами. В этот миг большая война заглянула ребёнку прямо в лицо.
+          </p>
+<div class="voice-card">
+<div class="voice-head">
+<span>Запись из личных архивов</span>
+<span>Зима 1941–1942 гг.</span>
+</div>
+<blockquote>«Я тоже бегала, смотрела убитого солдата. Это ведь любопытство было, что там было, 4–5 лет, нам интересно было. А он так… хранилище было, он так облокотился… головку положил вот так… Убитый лежал, глаза открыты, голубые-голубые…»</blockquote>
+<div class="voice-author">— Валентина Егоровна Кочеткова</div>
+<audio controls="" src="assets/audio5.m4a"></audio>
+</div>
+</div>
+<figure class="photo-frame">
+<img alt="Военная зима, похороны погибших, 1943 г." onclick="openModal(this.src, 'Трагедия мирного населения и солдат в годы Великой Отечественной войны (снимок 1943 г.).')" src="assets/lenin-1943.jpg"/>
+<figcaption>
+<span>Суровая реальность войны: зима и потери, которые дети видели своими глазами.</span>
+<span class="photo-year">1943 год</span>
+</figcaption>
+</figure>
+</div>
+</div>
+</section>
+<section class="chapter" id="labor">
+<div class="container">
+<div class="chapter-header">
+<div aria-hidden="true" class="chapter-divider"></div>
+<h2 class="chapter-title">Работа и голод в военные годы</h2>
+</div>
+<div class="two-col">
+<div class="prose">
+<h3 style="font-family: var(--font-display); font-size: 1.55rem; margin-bottom: 0.85rem;">Дети уходили в поле вместо взрослых</h3>
+<p>
+            Поскольку все мужчины ушли на фронт, колхозная земля держалась на женщинах и детях. В 5–7 лет Валентина уже работала в поле наравне со старшими: полола морковь и свёклу, сажала капусту.
+          </p>
+<div class="encyclopedia-note">
+<span class="encyclopedia-badge">Исторический словарь</span>
+<h4>Трудодни и военный продналог</h4>
+<p>
+              За работу в колхозе платили не деньгами, а трудоднями: каждый рабочий день отмечали в ведомости. В конце сезона семье выдавали часть урожая, а значительную долю зерна и овощей направляли на нужды фронта.
+            </p>
+</div>
+<h3 style="font-family: var(--font-display); font-size: 1.55rem; margin: 2rem 0 0.85rem;">9 мая 1945 года: праздник со слезами</h3>
+<p>
+            О капитуляции Германии в деревне узнали из уличного рупора. Ликование перемешалось с тихим горем: из восьми домов деревни Федино на фронт ушли восемь мужчин — и <strong>не вернулся ни один</strong>. Поколение 1900–1910 годов рождения полегло почти целиком. Из всей родни уцелели только два младших брата отца, рождённые позже.
+          </p>
+<div class="voice-card">
+<div class="voice-head">
+<span>Запись из личных архивов</span>
+<span>9 мая 1945 года</span>
+</div>
+<blockquote>«Ну, женщины как же были рады до страсти. Ну а что, все мужчины все погибли. У нас что в деревне — восемь домов, восемь мужчин ушло. Они все погибли…»</blockquote>
+<div class="voice-author">— Валентина Егоровна Кочеткова</div>
+<audio controls="" src="assets/audio6.m4a"></audio>
+</div>
+<h3 style="font-family: var(--font-display); font-size: 1.55rem; margin: 2rem 0 0.85rem;">1947 год: страшнее самой войны</h3>
+<p>
+            Самым тяжёлым воспоминанием прабабушки оказался не страх перед немцами, а голод 1947 года. В деревне не было ни хлеба, ни муки. Весной дети ходили по оттаявшим полям и собирали перезимовавшую, мёрзлую и гнилую картошку. Её очищали, пропускали через мясорубку и пекли лепёшки, которые в народе прозвали <strong>«тошнотиками»</strong>. Семью Валентины спасала собственная корова — молоко позволяло замешивать лепёшки и не опухнуть от голода.
+          </p>
+<div class="voice-card">
+<div class="voice-head">
+<span>Запись из личных архивов</span>
+<span>Весна 1947 года</span>
+</div>
+<blockquote>«У нас корова была, молочком разводили и делали лепёшки… тоже ели. Всё ели, ничего, голодные. У нас молоко было, хоть корова хоть доилась, с молочком ничего. А у кого коров не было, то начали девочки пухнуть тоже. Ну им рыбий жир давали…»</blockquote>
+<div class="voice-author">— Валентина Егоровна Кочеткова</div>
+<audio controls="" src="assets/audio7.m4a"></audio>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 1.5rem;">
+<figure class="photo-frame">
+<img alt="Дети работают в поле" onclick="openModal(this.src, 'Дети работают на колхозном поле в годы Великой Отечественной войны.')" src="assets/field-work.jpg"/>
+<figcaption>
+<span>Дети на сельскохозяйственных работах в военные годы.</span>
+<span class="photo-year">1941–1945 годы</span>
+</figcaption>
+</figure>
+<figure class="photo-frame">
+<img alt="Послевоенная юность, лыжные соревнования" onclick="openModal(this.src, 'Валентина Егоровна Кочеткова на лыжных соревнованиях, номер 168 (семейный архив).')" src="assets/sports-group.jpg"/>
+<figcaption>
+<span>Валентина Егоровна на лыжных соревнованиях — под номером 168.</span>
+<span class="photo-year">1950-е годы</span>
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</section>
+<section class="chapter" id="battle">
+<div class="container">
+<div class="chapter-header">
+<h2 class="chapter-title">Битва за Москву: <em>хронология событий</em></h2>
+<p class="family-connection">Для семьи Смирновых битва была не далёкой историей: в конце ноября 1941 года немецкие войска вошли в Федино. Валентина Егоровна тогда была ребёнком и пережила оккупацию вместе с родными.</p>
+</div>
+<details class="story-disclosure">
+<summary>Как проходила битва за Москву</summary>
+<div class="disclosure-content">
+<p class="disclosure-hint">Выберите дату, чтобы прочитать о ключевом событии.</p>
+<div class="battle-timeline" id="battleTimeline">
+<button class="battle-event active" data-event="0"><strong>30 сентября 1941</strong><span>Начало операции «Тайфун»</span><small>Наступление группы армий «Юг» и группы армий «Центр» на Брянском направлении; начало Московской стра…</small></button>
+<button class="battle-event" data-event="1"><strong>2 октября 1941</strong><span>Наступление на вяземском направлении</span><small>Основные силы группы армий «Центр» начали наступление на западные подступы к Москве. В районе Вязьмы…</small></button>
+<button class="battle-event" data-event="2"><strong>10 октября 1941</strong><span>Перестройка обороны</span><small>После тяжёлых потерь и окружений оборона московского направления reorganизовывалась; командование За…</small></button>
+<button class="battle-event" data-event="3"><strong>19–20 октября 1941</strong><span>Осадное положение</span><small>В Москве введено осадное положение. На улицах возводились баррикады, формировались рубежи обороны, ж…</small></button>
+<button class="battle-event" data-event="4"><strong>Ноябрь 1941</strong><span>Бои на ближних подступах</span><small>В течение ноября немецкие войска продолжали попытки прорваться к Москве. Советские части удерживали …</small></button>
+<button class="battle-event" data-event="5"><strong>5 декабря 1941</strong><span>Начало контрнаступления</span><small>Советские войска начали контрнаступление на Калининском фронте; 6 декабря наступление развернулось н…</small></button>
+<button class="battle-event" data-event="6"><strong>12 декабря 1941</strong><span>Освобождение Солнечногорска</span><small>Солнечногорск был освобождён советскими войсками. Это важная дата для исторического контекста района…</small></button>
+<button class="battle-event" data-event="7"><strong>7 января 1942</strong><span>Развитие наступления</span><small>К началу января наступление продолжалось и постепенно переходило в более широкие операции на западно…</small></button>
+<button class="battle-event" data-event="8"><strong>20 апреля 1942</strong><span>Завершение Московской битвы</span><small>20 апреля принято считать окончанием Московской стратегической битвы — оборонительного этапа и контр…</small></button>
+</div>
+<div aria-live="polite" class="battle-detail">
+<div>
+<div class="chapter-tag" id="battleDate">30 сентября 1941 года</div>
+<h3 id="battleTitle">Начало операции «Тайфун»</h3>
+<p id="battleText">Немецкие войска начали наступление на брянском направлении. Операция «Тайфун» была нацелена на захват Москвы. Началась Московская стратегическая оборонительная операция.</p>
+</div>
+<img alt="Бои на Брянском направлении, осень 1941 года" id="battlePhoto" src="assets/battle-bryansk-30-september.jpg"/>
+</div>
+</div>
+</details>
+</div>
+</section>
+<section class="chapter" id="children-stories">
+<div class="container">
+<div class="chapter-header">
+<div aria-hidden="true" class="chapter-divider"></div>
+<h2 class="chapter-title">Дети войны</h2>
+<p class="family-connection">В 1941 году Валентине Егоровне было всего пять лет. Она росла в те же военные годы, что и ребята, о которых рассказывается ниже. Эти герои не были членами семьи Смирновых — их истории помогают понять, через что пришлось пройти поколению детей прабабушки.</p>
+</div>
+<details class="story-disclosure">
+<summary>Открыть истории детей</summary>
+<div class="disclosure-content">
+<div class="stories-slider-wrap">
+<button aria-label="Предыдущая история" class="slider-arrow" id="storiesPrev" type="button">←</button>
+<div class="stories-slider" id="storiesSlider">
+<article class="story-slide">
+<img alt="Архивный портрет Вали Котика" onclick="openModal(this.src, 'Архивный портрет Вали Котика. Источник и условия использования указаны внизу сайта.')" src="assets/hero-valya-kotik.jpg"/>
+<div class="story-slide-body">
+<div class="chapter-tag">Партизан-разведчик</div>
+<h3>Валя Котик</h3>
+<p>Валя помогал подпольщикам: собирал сведения о вражеских постах и передвижениях, участвовал в разведке. Позже ушёл в партизанский отряд. Погиб в феврале 1944 года, выполняя боевое задание. Посмертно удостоен звания Героя Советского Союза.</p>
+<span class="story-source-label">1930–1944</span>
+</div>
+</article>
+<article class="story-slide">
+<img alt="Памятный почтовый конверт, посвящённый Зине Портновой" onclick="openModal(this.src, 'Памятный почтовый конверт с изображением Зины Портновой; это не фотография военного времени.')" src="assets/hero-zina-portnova.jpg"/>
+<div class="story-slide-body">
+<div class="chapter-tag">Подпольщица и партизанка</div>
+<h3>Зина Портнова</h3>
+<p>Зина участвовала в подпольной организации «Юные мстители», распространяла листовки и выполняла опасные поручения. После ареста выдержала пытки и не выдала товарищей. Была казнена в январе 1944 года; посмертно получила звание Героя Советского Союза.</p>
+<span class="story-source-label">1926–1944</span>
+</div>
+</article>
+<article class="story-slide">
+<img alt="Мемориальная скульптура пионерам-героям, включая Марата Казея" onclick="openModal(this.src, 'Мемориальная скульптура пионерам-героям; Марат Казей изображён в составе группы.')" src="assets/hero-marat-kazey.jpg"/>
+<div class="story-slide-body">
+<div class="chapter-tag">Партизан-разведчик</div>
+<h3>Марат Казей</h3>
+<p>Марат вместе с партизанами участвовал в разведывательных операциях и минировании железнодорожных путей. В мае 1944 года оказался в окружении и продолжал сопротивление до последнего. Посмертно удостоен звания Героя Советского Союза.</p>
+<span class="story-source-label">1929–1944</span>
+</div>
+</article>
+<article class="story-slide">
+<img alt="Памятная почтовая марка с изображениями Лёни Голикова и Вали Котика" onclick="openModal(this.src, 'Памятная почтовая марка с изображениями Лёни Голикова и Вали Котика.')" src="assets/hero-lenya-golikov.jpg"/>
+<div class="story-slide-body">
+<div class="chapter-tag">Партизан-разведчик</div>
+<h3>Лёня Голиков</h3>
+<p>Лёня участвовал в партизанских операциях, диверсиях на коммуникациях противника и разведке. В августе 1942 года он захватил немецкого генерал-майора с важными документами. Погиб в январе 1943 года; посмертно удостоен звания Героя Советского Союза.</p>
+<span class="story-source-label">1926–1943</span>
+</div>
+</article>
+</div>
+<button aria-label="Следующая история" class="slider-arrow" id="storiesNext" type="button">→</button>
+</div>
+</div>
+</details>
+</div>
+</section>
+<section class="chapter" id="kartoteka">
+<div class="container">
+<div class="chapter-header">
+<div aria-hidden="true" class="chapter-divider"></div>
+<h2 class="chapter-title">Летопись семьи Смирновых: <em>1936—1947</em></h2>
+</div>
+<div class="cards-grid" id="cardsGrid">
+<article class="event-card" data-cat="rear">
+<div>
+<div class="event-card-head">
+<span class="event-year">1936</span>
+</div>
+<h3>Рождение в деревне Федино</h3>
+<p>В Солнечногорском районе Московской области в семье Егора Ивановича Смирнова рождается дочь Валентина.</p>
+</div>
+</article>
+<article class="event-card" data-cat="front">
+<div>
+<div class="event-card-head">
+<span class="event-year">27.08.1941</span>
+</div>
+<h3>Мобилизация отца</h3>
+<p>Егор Иванович привозит жену с новорождённым сыном Борисом из больницы и в тот же день уходит на фронт.</p>
+</div>
+</article>
+<article class="event-card" data-cat="front">
+<div>
+<div class="event-card-head">
+<span class="event-year">05.09.1941</span>
+</div>
+<h3>Гибель под Смоленском</h3>
+<p>Прямое попадание немецкого снаряда в окоп. Красноармеец Е. И. Смирнов умирает от ран и похоронен в г. Ельня.</p>
+</div>
+</article>
+<article class="event-card" data-cat="occupation">
+<div>
+<div class="event-card-head">
+<span class="event-year">Конец ноября 1941</span>
+</div>
+<h3>Захват Федино</h3>
+<p>Немецкие части занимают дома и школу. Всю деревню выгоняют на мороз в закрытое картофельное хранилище.</p>
+</div>
+</article>
+<article class="event-card" data-cat="occupation">
+<div>
+<div class="event-card-head">
+<span class="event-year">Декабрь 1941</span>
+</div>
+<h3>Освобождение и солдат в подвале</h3>
+<p>После контрнаступления под Москвой враг бежит, оставив тёплые печи. В хранилище дети находят погибшего голубоглазого бойца.</p>
+</div>
+</article>
+<article class="event-card" data-cat="rear">
+<div>
+<div class="event-card-head">
+<span class="event-year">1942—1944</span>
+</div>
+<h3>Колхозные трудодни</h3>
+<p>С 5–7 лет Валентина работает на колхозном поле: полола морковь и свёклу, сажает капусту за «палочки» в ведомости.</p>
+</div>
+</article>
+<article class="event-card" data-cat="front">
+<div>
+<div class="event-card-head">
+<span class="event-year">09.05.1945</span>
+</div>
+<h3>День Победы со слезами</h3>
+<p>Из 8 домов деревни Федино на фронт ушли 8 мужчин — не вернулся никто. В родне выжили лишь двое младших братьев отца.</p>
+</div>
+</article>
+<article class="event-card" data-cat="rear">
+<div>
+<div class="event-card-head">
+<span class="event-year">Весна 1947</span>
+</div>
+<h3>Голод и лепёшки-«тошнотики»</h3>
+<p>Сбор перезимовавшей мёрзлой картошки на полях. Семью от голодных отёков спасает молоко домашней коровы.</p>
+</div>
+</article>
+<article class="event-card" data-cat="rear">
+<div>
+<div class="event-card-head">
+<span class="event-year">1950-е гг.</span>
+</div>
+<h3>Возвращение к мирной жизни</h3>
+<p>Юность, учёба, участие в спортивных соревнованиях и сохранение памяти об отце и военном детстве для правнуков.</p>
+</div>
+</article>
+</div>
+</div>
+</section>
+<section class="epilogue">
+<div class="epilogue-inner">
+<div>
+<div class="chapter-tag" style="color: var(--red-accent);">Заключение исследования</div>
+<h2>Она помнит. <em>И может рассказать.</em></h2>
+<p>
+          Детство моей прабабушки прошло в годы войны. Она потеряла отца, пережила оккупацию, голодала и работала в поле с ранних лет. Сегодня Валентина Егоровна жива, и её воспоминания помогают нам увидеть историю не только по датам и документам, но и глазами ребёнка.
+        </p>
+<p>
+          Пока рядом с нами живут люди, пережившие войну детьми, у нас есть возможность услышать их собственные слова. Важно бережно записывать эти рассказы, сопоставлять их с архивными документами и передавать следующим поколениям.
+        </p>
+<a class="btn-light" href="#" style="color: var(--ink-main); border-color: var(--ink-main); display: inline-block; margin-top: 0.75rem;">↑ Вернуться к началу работы</a>
+</div>
+<div class="epilogue-photo">
+<img alt="Валентина Егоровна Кочеткова" onclick="openModal(this.src, 'Валентина Егоровна Кочеткова — живая участница семейной истории и хранительница памяти.')" src="assets/portrait-valentina.jpg"/>
+</div>
+</div>
+</section>
+<footer id="sources">
+<div class="footer-inner footer-main">
+<div><strong>«Детство, опалённое войной»</strong><br/>Семейная хроника · 2026</div>
+<a href="#childhood">К началу сайта ↑</a>
+</div>
+<div class="footer-sources">
+<h3>Источники и материалы</h3><ul><li><a href="https://pamyat-naroda.ru/heroes/memorial-chelovek_zahoronenie261350489/" rel="noopener" target="_blank">Память народа — карточка о Смирнове Егоре Ивановиче (сведения о захоронении)</a></li><li><a href="https://www.polkrf.ru/articles/deti-geroi-vojny/valya-kotik-2923" rel="noopener" target="_blank">Бессмертный полк России — Валя Котик</a></li><li><a href="https://parkpatriot.ru/o-parke/stati/portnova-zinaida-martynovna/" rel="noopener" target="_blank">Парк «Патриот» — Зинаида Мартыновна Портнова</a></li><li><a href="https://polkrf.ru/articles/deti-geroi-vojny/marat-kazei-2993" rel="noopener" target="_blank">Бессмертный полк России — Марат Казей</a></li><li><a href="https://parkpatriot.ru/o-parke/stati/golikov-leonid-aleksandrovich/" rel="noopener" target="_blank">Парк «Патриот» — Леонид Александрович Голиков</a></li><li><a href="https://xn----7sbcg3blegbaest6l.xn--p1ai/?page_id=2663" rel="noopener" target="_blank">Материал о детях-героях</a></li><li><a href="https://www.great-country.ru/articles/sssr/vov/00151.html" rel="noopener" target="_blank">Материал о битве за Москву</a></li><li><a href="https://ru.wikipedia.org/wiki/Клинско-Солнечногорская_оборонительная_операция" rel="noopener" target="_blank">Клинско-Солнечногорская оборонительная операция (справочная статья Википедии)</a></li><li><a href="https://ru.wikipedia.org/wiki/Клинско-Солнечногорская_наступательная_операция" rel="noopener" target="_blank">Клинско-Солнечногорская наступательная операция (справочная статья Википедии)</a></li><li>Личное интервью с В. Е. Кочетковой, записанное автором сайта (семейное свидетельство).</li><li>Фотографии из семейного альбома 1940-х годов — личный семейный архив.</li></ul>
+</div>
+</footer>
+<div aria-label="Фоновая музыка" class="music-player">
+<button aria-label="Включить или выключить фоновую музыку" aria-pressed="false" id="musicToggle" type="button">Включить музыку</button>
+<label class="volume-control" for="musicVolume" title="Регулировка громкости"><input id="musicVolume" max="100" min="0" step="1" type="range" value="50"/><span id="volumeValue">50%</span></label>
+<audio id="backgroundMusic" loop="" preload="none"><source src="assets/my-music.mp3" type="audio/mpeg"/></audio>
+</div>
+<div class="modal" id="imgModal" onclick="closeModal(event)">
+<button class="modal-close" onclick="closeModal(event)">×</button>
+<div class="modal-box">
+<img alt="" id="modalImg" src=""/>
+<div class="modal-text" id="modalCaption"></div>
+</div>
+</div>
+<script>
+    window.addEventListener('scroll', () => {
+      const top = document.documentElement.scrollTop || document.body.scrollTop;
+      const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+      document.getElementById('progressBar').style.width = ((top / height) * 100) + '%';
+    });
+
+// Интерактивная хронология Московской битвы.
+const battleEvents = [
+  {
+    date: '30 сентября 1941 года',
+    title: 'Начало операции «Тайфун»',
+    text: '30 сентября войска группы армий «Центр» начали наступление на брянском направлении. Операция «Тайфун» предусматривала разгром советских войск западнее Москвы и дальнейшее продвижение к столице. С этой даты началась Московская стратегическая оборонительная операция, охватившая тяжёлые бои на нескольких направлениях.',
+    image: 'assets/battle-bryansk-30-september.jpg'
+  },
+  {
+    date: '2 октября 1941 года',
+    title: 'Наступление на вяземском направлении',
+    text: '2 октября развернулось наступление основных сил группы армий «Центр» на московском направлении. На вяземском участке советские войска оказались под угрозой окружения; в последующие дни части сдерживали продвижение противника и с боями выходили из кольца. Эти сражения осложнили оборону западных подступов к Москве.',
+    image: 'assets/battle-vyazma-2-october.jpg'
+  },
+  {
+    date: '10 октября 1941 года',
+    title: 'Перестройка обороны',
+    text: 'После прорывов под Вязьмой и Брянском оборона столицы срочно перестраивалась. 10 октября командование объединённым Западным фронтом принял Г. К. Жуков; войска собирали на новых рубежах, прикрывая направления к Москве и организуя упорное сопротивление.',
+    image: 'assets/battle-liberated-village.jpg'
+  },
+  {
+    date: '19–20 октября 1941 года',
+    title: 'Осадное положение в Москве',
+    text: '19 октября постановлением ГКО в Москве и прилегающих районах с 20 октября было введено осадное положение. На улицах появились баррикады, противотанковые заграждения и посты; жители и городские службы участвовали в строительстве оборонительных рубежей.',
+    image: 'assets/battle-barricades.jpg'
+  },
+  {
+    date: 'Ноябрь 1941 года',
+    title: 'Бои на ближних подступах',
+    text: 'В ноябре вермахт предпринял второе генеральное наступление на Москву. Бои шли на ближних подступах к столице в условиях морозов, нехватки снабжения и значительных потерь. Советские войска удерживали рубежи, не позволяя противнику добиться решающего прорыва.',
+    image: 'assets/battle-defense-line.jpg'
+  },
+  {
+    date: '5–6 декабря 1941 года',
+    title: 'Начало контрнаступления',
+    text: '5 декабря контрнаступление началось на Калининском фронте, а 6 декабря его развернули войска Западного и Юго-Западного фронтов. Советские части атаковали ослабленные и растянутые соединения противника, отбрасывая немецкие войска от Москвы. Этот перелом стал важнейшим этапом битвы.',
+    image: 'assets/battle-1942.jpg'
+  },
+  {
+    date: '12 декабря 1941 года',
+    title: 'Освобождение Солнечногорска',
+    text: '12 декабря советские войска освободили Солнечногорск в ходе контрнаступления на северо-западном направлении. Отступление противника от города стало частью общего продвижения Красной армии в Подмосковье. Эта дата обозначает региональный ход операции, но не является автоматически датой освобождения Федино.',
+    image: 'assets/battle-counteroffensive.jpg'
+  },
+  {
+    date: 'Январь 1942 года',
+    title: 'Развитие наступления',
+    text: 'В январе 1942 года контрнаступление переросло в общее наступление советских войск на западном направлении. 7 января обозначает завершение контрнаступления и развитие операции, а не окончание Московской битвы: боевые действия продолжались, задачи и рубежи наступления менялись.',
+    image: 'assets/battle-winter-1942.jpg'
+  },
+  {
+    date: '20 апреля 1942 года',
+    title: 'Окончание Московской битвы',
+    text: '20 апреля 1942 года принято считать завершением Московской стратегической битвы. Оборона Москвы, контрнаступление декабря 1941 года и последующее развитие наступления сорвали план вермахта захватить столицу и отбросили немецкие войска от города. Сражение стало важным стратегическим переломом зимней кампании.',
+    image: 'assets/battle-soldiers-front.jpg'
+  }
+];
+
+    document.querySelectorAll('.battle-event').forEach((button) => {
+      button.addEventListener('click', () => {
+        const event = battleEvents[Number(button.dataset.event)];
+        document.querySelectorAll('.battle-event').forEach((item) => item.classList.remove('active'));
+        button.classList.add('active');
+        document.getElementById('battleDate').textContent = event.date;
+        document.getElementById('battleTitle').textContent = event.title;
+        document.getElementById('battleText').textContent = event.text;
+        const photo = document.getElementById('battlePhoto');
+        photo.src = event.image;
+        photo.alt = event.title;
+      });
+    });
+
+    // Горизонтальная лента историй детей войны.
+    const storiesSlider = document.getElementById('storiesSlider');
+    const storySlides = Array.from(storiesSlider.querySelectorAll('.story-slide'));
+    let storyIndex = 0;
+    function goToStory(index) {
+      storyIndex = (index + storySlides.length) % storySlides.length;
+      storySlides[storyIndex].scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'start' });
+    }
+    document.getElementById('storiesPrev').addEventListener('click', () => goToStory(storyIndex - 1));
+    document.getElementById('storiesNext').addEventListener('click', () => goToStory(storyIndex + 1));
+    storiesSlider.addEventListener('scroll', () => {
+      const sliderRect = storiesSlider.getBoundingClientRect();
+      let closest = 0, distance = Infinity;
+      storySlides.forEach((slide, i) => { const d = Math.abs(slide.getBoundingClientRect().left - sliderRect.left); if (d < distance) { distance = d; closest = i; } });
+      storyIndex = closest;
+    }, { passive: true });
+
+    // Музыка запускается только после нажатия посетителя: так работают ограничения браузеров.
+    const backgroundMusic = document.getElementById('backgroundMusic');
+    const musicToggle = document.getElementById('musicToggle');
+
+    // Громкость регулируется ползунком; начальное значение — 50%.
+    const musicVolume = document.getElementById('musicVolume');
+    const volumeValue = document.getElementById('volumeValue');
+    backgroundMusic.volume = Number(musicVolume.value) / 100;
+    musicVolume.addEventListener('input', () => {
+      backgroundMusic.volume = Number(musicVolume.value) / 100;
+      volumeValue.textContent = musicVolume.value + '%';
+    });
+
+    
+
+    musicToggle.addEventListener('click', async () => {
+      if (backgroundMusic.paused) {
+        try {
+          await backgroundMusic.play();
+          musicToggle.textContent = 'Выключить музыку';
+          musicToggle.setAttribute('aria-pressed', 'true');
+        } catch (error) {
+        }
+      } else {
+        backgroundMusic.pause();
+        musicToggle.textContent = 'Включить музыку';
+        musicToggle.setAttribute('aria-pressed', 'false');
+      }
+    });
+
+
+    const docsData = [
+      {
+        img: 'assets/doc-kniga.jpg',
+        title: 'Книга памяти. Московская область. Книга 1 (стр. 271)',
+        desc: 'Официальное издание увековечения памяти воинов Подмосковья, не вернувшихся с фронтов Великой Отечественной войны.',
+        quote: '«СМИРНОВ Егор Иванович, кр-ц, 1908 г.р., д. Захарьино. Призван 27.08.41 г. Умер от ран 05.09.41 г. Похоронен: г. Ельня Смоленской обл.»'
+      },
+      {
+        img: 'assets/doc-spisok.jpg',
+        title: 'Именной список безвозвратных потерь (запись № 6967)',
+        desc: 'Начало документальной записи: указаны дата гибели Егора Ивановича Смирнова и место захоронения — город Ельня.',
+        quote: '«Рядовой Смирнов Егор Иванович, 1908 г.р. Дата гибели: 05.09.1941. Похоронен в городе Ельне.»'
+      },
+      {
+        img: 'assets/doc-zahoronenie.jpg',
+        title: 'Продолжение списка: перезахоронение в Ельне',
+        desc: 'Продолжение сведений о захоронении: документ уточняет, что Егора Ивановича Смирнова перезахоронили в Ельне из деревни Селенка.',
+        quote: '«Перезахоронен из деревни Селенка в Ельню, Смоленская область.»'
+      }
+    ];
+
+    function switchDoc(index, btn) {
+      document.querySelectorAll('.doc-tab-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      document.getElementById('docImg').src = docsData[index].img;
+      document.getElementById('docTitle').textContent = docsData[index].title;
+      document.getElementById('docDesc').textContent = docsData[index].desc;
+      document.getElementById('docQuote').textContent = docsData[index].quote;
+    }
+
+    
+    function openModal(src, caption) {
+      document.getElementById('modalImg').src = src;
+      document.getElementById('modalCaption').textContent = caption;
+      document.getElementById('imgModal').classList.add('open');
+    }
+
+    function closeModal(e) {
+      if (e.target.id === 'imgModal' || e.target.classList.contains('modal-close')) {
+        document.getElementById('imgModal').classList.remove('open');
+      }
+    }
+  </script>
+</body>
+</html>
